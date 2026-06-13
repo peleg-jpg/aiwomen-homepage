@@ -14,7 +14,29 @@
     <link rel="preload" as="image" href="assets/hero-portrait.webp" fetchpriority="high" />
     <link rel="preload" as="image" href="assets/logo.webp" />
     <style>
-@import url("https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Bellefair&family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Karantina:wght@300;400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&display=swap");
+
+/* Discovery FS - fontshok (Shuki Dayan). Self-hosted, Hebrew + Latin.
+   Only two weights exist: Light 300 + Bold 700. CSS nearest-face matching
+   maps 400/500 -> Light, 600/700/800 -> Bold automatically. */
+@font-face {
+  font-family: "Discovery FS";
+  src:
+    url("assets/fonts/Discovery_Fs-Light.woff2") format("woff2"),
+    url("assets/fonts/Discovery_Fs-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Discovery FS";
+  src:
+    url("assets/fonts/Discovery_Fs-Bold.woff2") format("woff2"),
+    url("assets/fonts/Discovery_Fs-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   /* AiWomen Earth & Wisdom palette - ROSE dominant variant.
@@ -52,7 +74,7 @@
   width: 100%;
   min-height: 100vh;
   overflow-x: hidden;
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   color: var(--navy-soft);
   background: var(--canvas);
@@ -82,10 +104,10 @@
   padding-inline: var(--gutter);
 }
 .serif {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
 }
 .serif-italic {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
 }
 
@@ -388,7 +410,7 @@
   direction: rtl;
 }
 .brand-mark .wordmark {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-weight: 500;
   font-size: clamp(22px, 2.4vw, 32px);
@@ -403,7 +425,7 @@
 }
 
 .hero h1 {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(64px, 11vw, 160px);
   line-height: 0.95;
@@ -414,7 +436,7 @@
   margin-inline-start: 0;
 }
 .hero h1 .ital {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: normal;
   font-weight: 400;
   display: inline;
@@ -427,12 +449,12 @@ h2 em,
 h3 em,
 .section-title em,
 .feature .body h3 em {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: normal;
   font-weight: 400;
 }
 .hero .lead {
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 300;
   font-size: clamp(18px, 1.7vw, 23px);
   max-width: 38ch;
@@ -450,7 +472,7 @@ h3 em,
   padding-inline: 32px;
   background: #c8633f;
   color: #ffffff;
-  font-family: "Karantina", "Heebo", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: 18px;
   text-decoration: none;
@@ -569,7 +591,7 @@ h3 em,
   padding: 40px 0 100px;
 }
 .cta-banner h2 {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: normal;
   font-weight: 400;
   font-size: clamp(32px, 5vw, 80px);
@@ -603,7 +625,7 @@ h3 em,
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-size: 60px;
   color: var(--navy);
@@ -625,7 +647,7 @@ h3 em,
   font-weight: 600;
 }
 .cta-card-body h3 {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-weight: 500;
   font-size: 30px;
@@ -699,7 +721,7 @@ h3 em,
   animation: scroll-left 300s linear infinite;
   will-change: transform;
   white-space: nowrap;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-weight: 500;
   font-size: clamp(34px, 4.8vw, 62px);
@@ -767,7 +789,7 @@ h3 em,
 
 .section-title {
   text-align: center;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: normal;
   font-weight: 400;
   font-size: clamp(44px, 6.2vw, 88px);
@@ -923,7 +945,7 @@ h3 em,
     var(--rose);
 }
 .persona-card h3 {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(26px, 3vw, 40px);
   color: var(--navy);
@@ -948,7 +970,7 @@ h3 em,
   font-weight: 500;
 }
 .persona-quote {
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-size: clamp(12px, 1vw, 14px);
   color: var(--rose-deep);
@@ -1027,7 +1049,7 @@ h3 em,
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-size: 56px;
   color: var(--navy);
@@ -1054,7 +1076,7 @@ h3 em,
   font-weight: 600;
 }
 .goodie h3 {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-weight: 500;
   font-size: 22px;
@@ -1095,7 +1117,7 @@ h3 em,
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-size: clamp(80px, 14vw, 200px);
   color: var(--navy);
@@ -1123,7 +1145,7 @@ h3 em,
   font-weight: 600;
 }
 .feature .body h3 {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-weight: 500;
   font-size: clamp(36px, 5vw, 64px);
@@ -1183,13 +1205,13 @@ h3 em,
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-size: 64px;
   color: var(--navy);
 }
 .team-card h4 {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-weight: 500;
   font-size: 24px;
@@ -1283,7 +1305,7 @@ h3 em,
   margin-bottom: 18px;
 }
 .founder-title {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(48px, 7vw, 96px);
   line-height: 1;
@@ -1344,7 +1366,7 @@ h3 em,
     var(--rose-deep);
   display: grid;
   place-items: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 64px;
   color: var(--cream);
   box-shadow:
@@ -1353,7 +1375,7 @@ h3 em,
     0 12px 36px -12px rgba(184, 132, 127, 0.4);
 }
 .founder-name {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(40px, 4.5vw, 56px);
   line-height: 1.1;
@@ -1371,7 +1393,7 @@ h3 em,
   line-height: 1;
 }
 .founder-bio {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(19px, 1.6vw, 23px);
   line-height: 1.55;
   color: var(--navy);
@@ -1452,7 +1474,7 @@ h3 em,
   border-radius: 22px;
   padding: 40px 30px 32px;
   text-align: center;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-size: clamp(18px, 1.6vw, 22px);
   line-height: 1.5;
@@ -1486,7 +1508,7 @@ h3 em,
   line-height: 1;
   color: var(--rose);
   opacity: 0.55;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   z-index: 2;
 }
 .overwhelmed-quote:hover {
@@ -1500,13 +1522,13 @@ h3 em,
 }
 .overwhelmed-header {
   text-align: center;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(22px, 1.9vw, 28px);
   margin-bottom: 28px;
   color: rgba(245, 239, 230, 0.9);
 }
 .overwhelmed-header strong {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: 1.6em;
   color: var(--cream);
@@ -1526,7 +1548,7 @@ h3 em,
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(17px, 1.4vw, 18px);
   color: rgba(245, 239, 230, 0.85);
   font-weight: 500;
@@ -1543,7 +1565,7 @@ h3 em,
   margin-top: 0.6em;
 }
 .overwhelmed-stats strong {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: 1.3em;
   color: var(--cream);
@@ -1551,7 +1573,7 @@ h3 em,
 }
 .overwhelmed-closing {
   text-align: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(28px, 3vw, 40px);
   line-height: 1.35;
@@ -1688,14 +1710,14 @@ h3 em,
   place-items: center;
   background: var(--rose);
   color: var(--navy);
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 30px;
 }
 .community-icon.icon-sage {
   background: var(--sage);
 }
 .community-card h3 {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(40px, 4.5vw, 56px);
   color: var(--navy);
@@ -1743,7 +1765,7 @@ h3 em,
 }
 .tools-marquee-title {
   text-align: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(24px, 2.5vw, 32px);
   color: var(--cream);
@@ -1807,7 +1829,7 @@ h3 em,
   object-fit: contain;
 }
 .tools-marquee-item.text-logo {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: 38px;
   color: var(--navy);
@@ -1839,7 +1861,7 @@ h3 em,
 }
 .curriculum-title {
   text-align: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(48px, 7vw, 96px);
   line-height: 1;
@@ -1930,7 +1952,7 @@ h3 em,
   margin-top: -170px;
 }
 .curriculum-card h3 {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(40px, 4.5vw, 56px);
   color: var(--navy);
@@ -1943,7 +1965,7 @@ h3 em,
   text-overflow: ellipsis;
 }
 .curriculum-card .tagline {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   color: var(--rose-deep);
   font-size: clamp(18px, 1.6vw, 22px);
@@ -2030,7 +2052,7 @@ h3 em,
   border: 1px solid rgba(245, 239, 230, 0.06);
 }
 .final-cta h2 {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(48px, 7vw, 96px);
   line-height: 1;
@@ -2492,7 +2514,7 @@ h3 em,
   color: var(--cream);
 }
 .community-lead {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(20px, 1.65vw, 25px);
   line-height: 1.7;
   color: rgba(245, 239, 230, 0.9);
@@ -2553,7 +2575,7 @@ h3 em,
 }
 .pillar-no {
   display: block;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 13px;
   letter-spacing: 0.32em;
   color: var(--rose);
@@ -2569,16 +2591,18 @@ h3 em,
   color: var(--sage);
 }
 .pillar-word {
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
-  font-size: clamp(52px, 5.5vw, 84px);
+  /* Cap sized so the widest word (משתפות ~298px@84) fits the card with the
+     same side margin as לומדות/נפגשות - was 84px and overflowed card 2. */
+  font-size: clamp(52px, 4.8vw, 72px);
   line-height: 0.95;
   color: var(--cream);
   margin: 0 0 14px;
   letter-spacing: -0.01em;
 }
 .pillar-sub {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(18px, 1.35vw, 21px);
   line-height: 1.65;
   color: rgba(245, 239, 230, 0.88);
@@ -2586,7 +2610,7 @@ h3 em,
 }
 .community-closing {
   text-align: center;
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(28px, 3vw, 44px);
   line-height: 1.25;
@@ -2676,7 +2700,7 @@ h3 em,
 }
 .curriculum-featured-eyebrow {
   display: block;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(17px, 1.3vw, 20px);
   letter-spacing: 0.2em;
   color: var(--terracotta);
@@ -2685,7 +2709,7 @@ h3 em,
   font-weight: 700;
 }
 .curriculum-featured-title {
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(32px, 3.5vw, 52px);
   line-height: 1.05;
@@ -2697,7 +2721,7 @@ h3 em,
   color: var(--terracotta);
 }
 .curriculum-featured-body {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(19px, 1.5vw, 22px);
   line-height: 1.75;
   color: var(--navy);
@@ -2847,7 +2871,7 @@ h3 em,
   z-index: 1;
 }
 .benefit-title {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(20px, 1.55vw, 23px);
   font-weight: 500;
   color: var(--cream);
@@ -3074,7 +3098,7 @@ h3 em,
 }
 .topic-no {
   display: block;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 15px;
   letter-spacing: 0.28em;
   color: var(--accent);
@@ -3082,7 +3106,7 @@ h3 em,
   font-weight: 700;
 }
 .topic-title {
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(26px, 2.4vw, 36px);
   line-height: 1.1;
@@ -3090,7 +3114,7 @@ h3 em,
   margin: 0 0 12px;
 }
 .topic-desc {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(17px, 1.3vw, 19px);
   line-height: 1.65;
   color: var(--navy);
@@ -3109,7 +3133,7 @@ h3 em,
   background: rgba(31, 45, 74, 0.08);
   border: 1px solid rgba(31, 45, 74, 0.16);
   border-radius: 999px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 15px;
   color: var(--navy);
   letter-spacing: 0.02em;
@@ -3133,14 +3157,14 @@ h3 em,
   margin-right: auto;
 }
 .support-title {
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(28px, 2.6vw, 40px);
   color: var(--cream);
   margin: 0 0 8px;
 }
 .support-sub {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(15px, 1.2vw, 18px);
   color: rgba(245, 239, 230, 0.7);
   margin: 0 0 24px;
@@ -3165,7 +3189,7 @@ h3 em,
   );
   border: 1px solid rgba(245, 239, 230, 0.22);
   border-radius: 999px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(14px, 1.1vw, 16px);
   color: var(--cream);
   box-shadow:
@@ -3321,7 +3345,7 @@ h3 em,
   margin-bottom: 14px;
 }
 .pricing-title {
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(34px, 4.2vw, 56px);
   line-height: 1.1;
@@ -3336,7 +3360,7 @@ h3 em,
   color: var(--terracotta);
 }
 .pricing-intro {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(20px, 1.65vw, 25px);
   line-height: 1.7;
   color: var(--navy);
@@ -3358,7 +3382,7 @@ h3 em,
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(15px, 1.2vw, 17px);
   color: var(--navy);
 }
@@ -3381,7 +3405,7 @@ h3 em,
   background: rgba(200, 99, 63, 0.1);
   border: 1px solid rgba(200, 99, 63, 0.28);
   border-radius: 999px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(14px, 1.1vw, 16px);
   color: var(--terracotta-2);
   margin-bottom: 48px;
@@ -3469,7 +3493,7 @@ h3 em,
   color: var(--cream);
   padding: 7px 18px;
   border-radius: 999px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 12px;
   letter-spacing: 0.04em;
   white-space: nowrap;
@@ -3481,7 +3505,7 @@ h3 em,
   box-shadow: 0 6px 14px -2px rgba(95, 131, 88, 0.4);
 }
 .pricing-card-label {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 18px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -3492,7 +3516,7 @@ h3 em,
 }
 .pricing-card-price {
   margin-bottom: 18px;
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   display: flex;
   align-items: baseline;
   justify-content: center;
@@ -3513,14 +3537,14 @@ h3 em,
 .price-period {
   display: block;
   width: 100%;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 17px;
   color: var(--navy);
   opacity: 0.7;
   margin-top: 6px;
 }
 .pricing-card-desc {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(16px, 1.3vw, 19px);
   line-height: 1.6;
   color: var(--navy);
@@ -3542,7 +3566,7 @@ h3 em,
     0 36px 72px -32px rgba(0, 0, 0, 0.18);
 }
 .lead-form-title {
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(28px, 2.6vw, 40px);
   line-height: 1.1;
@@ -3551,7 +3575,7 @@ h3 em,
   margin: 0 0 6px;
 }
 .lead-form-sub {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(14px, 1.1vw, 16px);
   color: var(--navy);
   opacity: 0.7;
@@ -3569,7 +3593,7 @@ h3 em,
   background: rgba(255, 255, 255, 0.6);
   border: 1px solid rgba(31, 45, 74, 0.15);
   border-radius: 12px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 16px;
   color: var(--navy);
   text-align: right;
@@ -3595,7 +3619,7 @@ button.lead-form-submit {
   color: #f5efe6 !important;
   border: none;
   border-radius: 12px;
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(22px, 2vw, 26px);
   letter-spacing: 0.04em;
@@ -3617,7 +3641,7 @@ button.lead-form-submit:hover:not(:disabled) {
   cursor: not-allowed;
 }
 .lead-form-status {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 15px;
   text-align: center;
   margin: 14px 0 0;
@@ -3962,7 +3986,7 @@ section[id] {
   gap: 10px;
   margin-top: 12px;
   padding: 2px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: 14px;
   line-height: 1.45;
   color: var(--navy);
@@ -4034,7 +4058,7 @@ section[id] {
   );
   color: var(--cream);
   border-radius: 999px;
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(22px, 2vw, 30px);
   letter-spacing: 0.04em;
@@ -4169,7 +4193,7 @@ section[id] {
 .v3-landing .pillar-no,
 .v3-landing .topic-no {
   display: block;
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(56px, 6vw, 88px) !important;
   line-height: 0.9 !important;
@@ -4294,14 +4318,14 @@ section[id] {
   background: var(--terracotta);
   color: var(--cream);
   border-radius: 999px;
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(14px, 1.2vw, 16px);
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 .pricing-banner-headline {
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(20px, 1.9vw, 28px) !important;
   color: var(--terracotta-2) !important;
@@ -4309,7 +4333,7 @@ section[id] {
   margin-top: 4px;
 }
 .pricing-banner-detail {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(15px, 1.25vw, 18px) !important;
   color: var(--navy) !important;
   opacity: 0.85;
@@ -4348,7 +4372,7 @@ section[id] {
   gap: 16px;
   max-width: 580px;
   margin: 12px auto 24px;
-  font-family: "Karantina", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(20px, 1.8vw, 26px);
   color: var(--terracotta);
   font-weight: 700;
@@ -4382,7 +4406,7 @@ section[id] {
   );
   border: 1.5px dashed var(--terracotta);
   border-radius: 12px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(15px, 1.3vw, 18px);
   color: var(--navy);
 }
@@ -4414,7 +4438,7 @@ section[id] {
   );
   border: 1.5px dashed var(--terracotta);
   border-radius: 12px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(15px, 1.3vw, 18px);
   color: var(--navy);
   cursor: pointer;
@@ -4499,13 +4523,13 @@ section[id] {
   border-color: var(--terracotta);
 }
 .tier-picker-option-label {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(16px, 1.25vw, 18px);
   color: var(--navy);
 }
 .tier-picker-option-price {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 600;
   font-size: clamp(15px, 1.15vw, 17px);
   color: var(--terracotta-2);
@@ -4581,6 +4605,10 @@ section[id] {
 }
 
 /* Primary popping CTAs (the big terracotta buttons) */
+/* White label text - two classes beat `.v3-landing a { color: inherit }` */
+.v3-landing .inline-cta-btn {
+  color: #fff;
+}
 .inline-cta-btn,
 .hero-cta-mobile,
 .final-cta-primary,
@@ -4740,7 +4768,7 @@ button.lead-form-submit:active:not(:disabled),
 }
 .who-its-for-sub {
   text-align: center;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-style: italic;
   font-size: clamp(20px, 2vw, 27px);
   line-height: 1.6;
@@ -4750,7 +4778,7 @@ button.lead-form-submit:active:not(:disabled),
 }
 .who-its-for-intro {
   text-align: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(22px, 2.4vw, 32px);
   line-height: 1.2;
@@ -4787,7 +4815,7 @@ button.lead-form-submit:active:not(:disabled),
   );
   border: 1px solid rgba(31, 45, 74, 0.12);
   border-radius: 999px;
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(17px, 1.45vw, 20px);
   color: var(--navy);
   box-shadow:
@@ -4858,7 +4886,7 @@ button.lead-form-submit:active:not(:disabled),
 }
 .who-its-for-closing {
   text-align: center;
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(34px, 3.6vw, 50px);
   line-height: 1.25;
@@ -4961,7 +4989,7 @@ button.lead-form-submit:active:not(:disabled),
   margin: 0 auto;
 }
 .personal-letter-para {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(18px, 1.55vw, 22px);
   line-height: 1.7;
   color: var(--navy);
@@ -4973,7 +5001,7 @@ button.lead-form-submit:active:not(:disabled),
   margin-top: 22px;
 }
 .personal-letter-closing {
-  font-family: "Karantina", "Bellefair", serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(28px, 3vw, 40px);
   line-height: 1.2;
@@ -5043,7 +5071,7 @@ button.lead-form-submit:active:not(:disabled),
     0 36px 72px -32px rgba(31, 45, 74, 0.28);
 }
 .hero-video-caption {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-size: clamp(15px, 1.4vw, 19px);
   line-height: 1.45;
   color: var(--navy);
@@ -5127,7 +5155,7 @@ button.lead-form-submit:active:not(:disabled),
 .v3-landing .community-closing,
 .v3-landing .timeline-title,
 .v3-landing .timeline-num {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
 }
 
@@ -5171,14 +5199,14 @@ button.lead-form-submit:active:not(:disabled),
 .v3-landing .marquee-track span,
 .v3-landing .tools-marquee-item,
 .v3-landing .timeline-text {
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
 }
 
 /* Eyebrow labels - Assistant 600 with tracking */
 .v3-landing .eyebrow,
 .v3-landing .eyebrow-line {
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 600;
   letter-spacing: 0.22em;
 }
@@ -5190,8 +5218,16 @@ button.lead-form-submit:active:not(:disabled),
 .v3-landing .pricing-cta,
 .v3-landing .pricing-banner-cta,
 .v3-landing .lead-form-submit {
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
+}
+
+/* Hero headline: Bold lead + Light sub.
+   The default h1 line stays Bold (700, from the header group above);
+   the .ital emphasis line runs Discovery Light 300 for editorial contrast. */
+.v3-landing .hero h1 .ital,
+.v3-landing .hero h1 .ital .nowrap {
+  font-weight: 300;
 }
 
 /* ============== HOW IT WORKS / TIMELINE ============== */
@@ -5205,7 +5241,7 @@ button.lead-form-submit:active:not(:disabled),
   text-align: center;
 }
 .how-it-works .eyebrow-line {
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 600;
   font-size: clamp(13px, 1.05vw, 16px);
   letter-spacing: 0.3em;
@@ -5215,7 +5251,7 @@ button.lead-form-submit:active:not(:disabled),
   text-transform: uppercase;
 }
 .how-it-works .section-title {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(48px, 7vw, 96px);
   line-height: 1;
@@ -5326,7 +5362,7 @@ button.lead-form-submit:active:not(:disabled),
   inset-inline-start: -38px;
 }
 .timeline-num {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: 24px;
   line-height: 1;
@@ -5352,7 +5388,7 @@ button.lead-form-submit:active:not(:disabled),
 }
 
 .timeline-title {
-  font-family: "Karantina", "Bellefair", Georgia, serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(22px, 2.1vw, 30px);
   line-height: 1.1;
@@ -5360,7 +5396,7 @@ button.lead-form-submit:active:not(:disabled),
   margin: 0 0 8px;
 }
 .timeline-text {
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
   font-weight: 400;
   font-size: clamp(14px, 1.05vw, 16px);
   line-height: 1.5;
@@ -5434,18 +5470,18 @@ button.lead-form-submit:active:not(:disabled),
 
 /* Image 4: pillar numbers (01/02/03) use the body font, not the display font. */
 .v3-landing .pillar-no {
-  font-family: "Assistant", system-ui, sans-serif !important;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif !important;
 }
 
 /* Image 7: testimonial section title in the body font, not the display font. */
 .v3-landing .overwhelmed .section-title,
 .v3-landing .overwhelmed .section-title em {
-  font-family: "Assistant", "Bellefair", system-ui, sans-serif;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif;
 }
 
 /* Image 9: bold lead-in words in the bullet list use the body font. */
 .v3-landing .overwhelmed-stats strong {
-  font-family: "Assistant", system-ui, sans-serif !important;
+  font-family: "Discovery FS", "Assistant", system-ui, sans-serif !important;
   font-weight: 700;
 }
 
